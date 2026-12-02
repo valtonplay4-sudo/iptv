@@ -1,0 +1,83 @@
+/* C+ Design Tokens — Dark First with Full Light Theme Support */
+
+:root {
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* Brand Colors */
+  --brand-red: #e50914;
+  --brand-red-bright: #ff1e27;
+  --brand-red-hover: #f21b26;
+  --brand-red-soft: rgba(229, 9, 20, 0.14);
+  --brand-red-border: rgba(229, 9, 20, 0.48);
+  --brand-gold: #eab308;
+  --brand-gold-soft: rgba(234, 179, 8, 0.14);
+
+  /* Dark Theme Surfaces (Default) */
+  --bg-canvas: #060608;
+  --bg-elevated: #101014;
+  --bg-surface: #15151b;
+  --bg-surface-hover: #1c1c24;
+  --bg-surface-active: #23232d;
+  --bg-header: rgba(6, 6, 8, 0.78);
+  --bg-nav: rgba(11, 11, 15, 0.92);
+  --bg-modal: #14141a;
+  --bg-input: #1a1a22;
+
+  /* Text Colors */
+  --text-primary: #f7f7f9;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --text-on-red: #ffffff;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --shadow-glow-red: 0 8px 24px rgba(229, 9, 20, 0.35);
+
+  /* Adaptive Logo Stage Defaults */
+  --logo-stage-light: #f4f5f7;
+  --logo-stage-dark: #101116;
+  --logo-stage-neutral: #e8eaef;
+
+  /* Layout & Safe Areas */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --header-height: 56px;
+  --bottom-nav-height: 62px;
+  --sidebar-width: 232px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 150ms;
+  --dur-normal: 240ms;
+}
+
+[data-theme='light'] {
+  --bg-canvas: #f4f5f7;
+  --bg-elevated: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f0f1f4;
+  --bg-surface-active: #e6e8ed;
+  --bg-header: rgba(244, 245, 247, 0.88);
+  --bg-nav: rgba(255, 255, 255, 0.94);
+  --bg-modal: #ffffff;
+  --bg-input: #eceef2;
+
+  --text-primary: #111115;
+  --text-secondary: #4a4a55;
+  --text-muted: #767684;
+
+  --border-subtle: rgba(17, 17, 21, 0.09);
+  --border-strong: rgba(17, 17, 21, 0.18);
+  --shadow-card: 0 8px 24px rgba(17, 17, 21, 0.08);
+  --shadow-glow-red: 0 8px 20px rgba(229, 9, 20, 0.25);
+}
